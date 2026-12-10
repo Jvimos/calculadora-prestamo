@@ -237,10 +237,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <dd>$<?= number_format($resumen['cuotaMensual'], 2, '.', ',') ?></dd>
                         </div>
                     </dl>
-                    <p class="nota-calculo">
-                        Tasa anual: <?= number_format($resumen['tasaInteres'], 2, '.', ',') ?> % ·
-                        Plazo: <?= (int) $resumen['plazo'] ?> meses
-                    </p>
                 <?php else: ?>
                     <div class="estado-vacio">
                         <span class="estado-vacio__icono" aria-hidden="true">↗</span>
@@ -254,18 +250,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <?php endif; ?>
             </section>
         </div>
-
-        <aside class="aviso" aria-label="Nota sobre el cálculo">
-            <span class="aviso__icono" aria-hidden="true">i</span>
-            <p>Este resultado es una estimación educativa basada en interés simple. No incluye comisiones, seguros ni otros cargos que una entidad financiera pudiera aplicar.</p>
-        </aside>
     </main>
-
-    <footer class="pie">
-        <div class="contenedor pie__contenido">
-            <span>Proyecto académico · Programación Orientada a Objetos en PHP</span>
-            <span>Unidad 5: Seguridad y vulnerabilidades</span>
-        </div>
-    </footer>
 </body>
 </html>

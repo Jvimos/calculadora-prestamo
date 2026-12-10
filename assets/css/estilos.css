@@ -40,14 +40,12 @@ body {
 }
 
 .encabezado__contenido,
-.marca,
-.pie__contenido {
+.marca {
     display: flex;
     align-items: center;
 }
 
-.encabezado__contenido,
-.pie__contenido {
+.encabezado__contenido {
     justify-content: space-between;
     height: 100%;
 }
@@ -386,12 +384,6 @@ h1 {
     color: var(--azul);
 }
 
-.nota-calculo {
-    margin: 15px 0 0;
-    color: var(--muted);
-    font-size: 11px;
-}
-
 .estado-vacio {
     display: grid;
     min-height: 224px;
@@ -443,45 +435,6 @@ h1 {
     font-size: 12px;
 }
 
-.aviso {
-    display: flex;
-    max-width: 800px;
-    align-items: flex-start;
-    gap: 11px;
-    margin: 22px auto 0;
-    padding: 14px 17px;
-    border: 1px solid #e4eaf2;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.65);
-}
-
-.aviso__icono {
-    display: grid;
-    flex: 0 0 19px;
-    width: 19px;
-    height: 19px;
-    place-items: center;
-    border-radius: 50%;
-    color: #536c9c;
-    background: #e9eff9;
-    font-size: 11px;
-    font-weight: 800;
-}
-
-.aviso p {
-    margin: 0;
-    color: var(--texto);
-    font-size: 11px;
-}
-
-.pie {
-    min-height: 58px;
-    border-top: 1px solid rgba(220, 228, 240, 0.8);
-    color: var(--muted);
-    background: rgba(255, 255, 255, 0.55);
-    font-size: 11px;
-}
-
 @media (max-width: 700px) {
     .principal {
         padding-top: 38px;
@@ -517,14 +470,6 @@ h1 {
     .etiqueta-unidad {
         padding-inline: 8px;
         font-size: 10px;
-    }
-
-    .pie__contenido {
-        align-items: flex-start;
-        flex-direction: column;
-        justify-content: center;
-        gap: 3px;
-        padding-block: 12px;
     }
 }
 
