@@ -27,6 +27,7 @@ calculadora-prestamos/
 ├── tests/
 │   └── PrestamoTest.php
 ├── .gitignore
+├── favicon.svg
 ├── index.php
 └── README.md
 ```
@@ -63,7 +64,7 @@ El resultado esperado es `Correcto: 12 comprobaciones.`
 El proyecto no requiere base de datos, variables de entorno ni dependencias. Para publicarlo en un hosting gratuito que permita PHP:
 
 1. Crea un sitio y verifica que el plan admita PHP 8.0 o superior.
-2. Sube el contenido de esta carpeta al directorio público del sitio (por ejemplo, `public_html`), conservando `index.php`, `clases/` y `assets/`.
+2. Sube el contenido de esta carpeta al directorio público del sitio (por ejemplo, `public_html`), conservando `index.php`, `favicon.svg`, `clases/` y `assets/`.
 3. Abre la URL asignada al sitio y prueba un cálculo válido y otro con datos inválidos.
 4. Comprueba que el hosting permita sesiones PHP, necesarias para el token del formulario.
 

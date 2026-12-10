@@ -98,6 +98,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Calcula el interés simple, el total y la cuota mensual aproximada de un préstamo.">
     <title>Calculadora de préstamos | APE Unidad 5</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="assets/css/estilos.css">
 </head>
 <body>
