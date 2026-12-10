@@ -73,21 +73,5 @@ El proyecto no requiere base de datos, variables de entorno ni dependencias. Par
 - **Sitio publicado:** <http://vimsjordi.free.nf/calculadora-prestamos/index.php>
 - **Repositorio Git público:** <https://github.com/Jvimos/calculadora-prestamo>
 
-## Inicializar y subir a GitHub
-
-Crea primero un repositorio público vacío en GitHub, sin README, licencia ni `.gitignore` generado por GitHub. Desde PowerShell, ejecuta:
-
-```powershell
-cd C:\xampp\htdocs\calculadora-prestamos
-git init
-git add .
-git commit -m "Crear calculadora de préstamos en PHP"
-git branch -M main
-git remote add origin https://github.com/<USUARIO>/<REPOSITORIO>.git
-git push -u origin main
-```
-
-Sustituye `<USUARIO>` y `<REPOSITORIO>` por los datos reales del repositorio. Después, reemplaza los estados pendientes de la sección **Enlaces de entrega** con las URLs definitivas.
-
 ## Autor SLOGN VIMS TOP GLOBAL
 **Nombre:** Vimos Lema Juan Carlos
