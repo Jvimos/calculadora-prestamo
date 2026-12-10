@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 final class Prestamo
 {
-    public const TASA_MINIMA = 15.60;
-    public const TASA_MAXIMA = 16.77;
+    public const TASA_MINIMA = 0.0;
+    public const TASA_MAXIMA = 100.0;
 
     private float $monto;
     private float $tasaInteres;
@@ -16,8 +16,8 @@ final class Prestamo
             throw new InvalidArgumentException('El monto debe ser un valor finito mayor que cero.');
         }
 
-        if (!is_finite($tasaInteres) || $tasaInteres < self::TASA_MINIMA || $tasaInteres > self::TASA_MAXIMA) {
-            throw new InvalidArgumentException('La tasa anual debe estar entre 15.60 % y 16.77 %.');
+        if (!is_finite($tasaInteres) || $tasaInteres <= self::TASA_MINIMA || $tasaInteres > self::TASA_MAXIMA) {
+            throw new InvalidArgumentException('La tasa anual debe ser mayor que 0 % y no superar el 100 %.');
         }
 
         if ($plazo <= 0) {

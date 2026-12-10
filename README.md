@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Aplicación web académica para calcular un préstamo mediante **interés simple**. El usuario ingresa un monto, una tasa anual entre **15.60 % y 16.77 %** y un plazo entero en meses. La aplicación presenta el interés generado, el total a pagar y una cuota mensual aproximada.
+Aplicación web académica para calcular un préstamo mediante **interés simple**. El usuario ingresa un monto, una tasa anual mayor que **0 %** y de hasta **100 %** (inclusive), y un plazo entero en meses. La referencia docente de **15.60 %–16.77 % anual** es orientativa, no un límite de validación. La aplicación presenta el interés generado, el total a pagar y una cuota mensual aproximada.
 
 La lógica financiera está encapsulada en la clase `Prestamo`; la interfaz y la validación HTTP se encuentran en `index.php`. El formulario valida los datos en el servidor, escapa las salidas HTML y utiliza un token CSRF de sesión. No guarda datos del usuario.
 
@@ -48,7 +48,7 @@ Los valores monetarios calculados se redondean a dos decimales. Los montos no fi
 1. Copia la carpeta `calculadora-prestamos` en `C:\xampp\htdocs\`.
 2. Abre el Panel de Control de XAMPP e inicia **Apache**.
 3. Visita <http://localhost/calculadora-prestamos/>.
-4. Ingresa un monto mayor que cero, una tasa entre 15.60 y 16.77, y el plazo en meses; presiona **Calcular préstamo**.
+4. Ingresa un monto mayor que cero, una tasa anual mayor que 0 % y hasta 100 % inclusive, y el plazo en meses; presiona **Calcular préstamo**. El rango de 15.60 %–16.77 % es referencial.
 
 No se requiere base de datos ni Composer. Para probar la lógica desde una terminal:
 
@@ -57,7 +57,7 @@ cd C:\xampp\htdocs\calculadora-prestamos
 php tests\PrestamoTest.php
 ```
 
-El resultado esperado es `Correcto: 12 comprobaciones.`
+El resultado esperado es `Correcto: 18 comprobaciones.`
 
 ## Publicación en hosting gratuito
 
@@ -105,7 +105,7 @@ El ZIP contiene únicamente archivos de la aplicación, documentación y pruebas
 ## Guion para video (máximo 3 minutos)
 
 1. **Presentación (0:00–0:20):** Indica el objetivo de la calculadora y que está desarrollada en PHP con POO para la actividad APE de la Unidad 5.
-2. **Funcionamiento e ingreso de datos (0:20–0:55):** Abre el sitio, muestra el formulario accesible y explica el monto, la tasa anual permitida (15.60–16.77 %) y el plazo entero en meses. Ingresa un ejemplo: monto 2500, tasa 16 y plazo 12.
+2. **Funcionamiento e ingreso de datos (0:20–0:55):** Abre el sitio, muestra el formulario accesible y explica el monto, la tasa anual admitida (mayor que 0 % y hasta 100 % inclusive), el rango referencial (15.60 %–16.77 %) y el plazo entero en meses. Ingresa un ejemplo: monto 2500, tasa 16 y plazo 12.
 3. **Resultados y fórmula (0:55–1:25):** Calcula y explica interés simple: `2500 × 0.16 × (12 / 12) = 400`; total `2900`; cuota aproximada `2900 / 12 = 241.67`. Muestra también el mensaje al probar un dato inválido.
 4. **POO y seguridad (1:25–2:10):** Enseña `clases/prestamo.php`; describe atributos privados, constructor validado, getters y los cuatro métodos públicos. Señala la validación del POST, escape HTML, token CSRF y ausencia de almacenamiento de datos.
 5. **Hosting y repositorio (2:10–2:50):** Muestra la URL pública ya desplegada y el repositorio GitHub. Recorre brevemente cómo se publica `index.php`, `clases/` y `assets/`. Si aún no están creados, publica el sitio y crea el repositorio antes de grabar esta parte.

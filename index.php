@@ -58,8 +58,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $errores[] = 'Ingresa una tasa de interés anual válida.';
         } else {
             $tasaValida = (float) $tasaIngresada;
-            if (!is_finite($tasaValida) || $tasaValida < Prestamo::TASA_MINIMA || $tasaValida > Prestamo::TASA_MAXIMA) {
-                $errores[] = 'La tasa anual debe estar entre 15.60 % y 16.77 %.';
+            if (!is_finite($tasaValida) || $tasaValida <= Prestamo::TASA_MINIMA || $tasaValida > Prestamo::TASA_MAXIMA) {
+                $errores[] = 'La tasa anual debe ser mayor que 0 % y no superar el 100 %.';
             }
         }
 
@@ -170,9 +170,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                 id="tasaInteres"
                                 name="tasaInteres"
                                 type="number"
-                                min="15.60"
-                                max="16.77"
-                                step="0.01"
+                                min="0"
+                                max="100"
+                                step="any"
                                 inputmode="decimal"
                                 value="<?= escapar($campos['tasaInteres']) ?>"
                                 required
@@ -180,7 +180,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             >
                             <span aria-hidden="true">%</span>
                         </div>
-                        <small id="ayuda-tasa">Rango permitido: 15.60 % a 16.77 % anual.</small>
+                        <small id="ayuda-tasa">Mayor que 0 % y hasta 100 % anual. Referencia: 15.60 %–16.77 %.</small>
                     </div>
 
                     <div class="campo">

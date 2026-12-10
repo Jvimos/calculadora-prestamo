@@ -44,6 +44,15 @@ comprobar($prestamo->obtenerResumen()['total'] === 2900.0, 'resumen con total ca
 $prestamoMedioAno = new Prestamo(1000.00, 15.60, 6);
 comprobar($prestamoMedioAno->calcularInteres() === 78.0, 'conversión de meses a años');
 
+$prestamoTasa10 = new Prestamo(1000.00, 10.00, 12);
+comprobar($prestamoTasa10->calcularInteres() === 100.0, 'acepta tasa válida de 10 % fuera del rango referencial');
+
+$prestamoTasa20 = new Prestamo(1000.00, 20.00, 12);
+comprobar($prestamoTasa20->calcularInteres() === 200.0, 'acepta tasa válida de 20 % fuera del rango referencial');
+
+$prestamoTasaMaxima = new Prestamo(1000.00, 100.00, 12);
+comprobar($prestamoTasaMaxima->calcularInteres() === 1000.0, 'acepta el límite superior de 100 %');
+
 comprobarExcepcion(
     static function (): void {
         new Prestamo(0.0, 16.00, 12);
@@ -52,9 +61,27 @@ comprobarExcepcion(
 );
 comprobarExcepcion(
     static function (): void {
-        new Prestamo(100.0, 20.0, 12);
+        new Prestamo(100.0, 0.0, 12);
     },
-    'rechaza una tasa fuera del rango'
+    'rechaza una tasa de 0 %'
+);
+comprobarExcepcion(
+    static function (): void {
+        new Prestamo(100.0, -0.01, 12);
+    },
+    'rechaza una tasa negativa'
+);
+comprobarExcepcion(
+    static function (): void {
+        new Prestamo(100.0, 100.01, 12);
+    },
+    'rechaza una tasa superior a 100 %'
+);
+comprobarExcepcion(
+    static function (): void {
+        new Prestamo(100.0, NAN, 12);
+    },
+    'rechaza una tasa no finita'
 );
 comprobarExcepcion(
     static function (): void {
