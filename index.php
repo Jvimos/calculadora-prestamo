@@ -243,10 +243,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <h3>Tu estimación aparecerá aquí</h3>
                         <p>Completa el formulario y selecciona <strong>Calcular préstamo</strong> para ver el detalle.</p>
                     </div>
-                    <div class="formula">
-                        <span>Fórmula de interés simple</span>
-                        <p><strong>Interés</strong> = monto × tasa anual × (meses ÷ 12)</p>
-                    </div>
                 <?php endif; ?>
             </section>
         </div>
