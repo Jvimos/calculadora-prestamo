@@ -69,7 +69,7 @@ El proyecto no requiere base de datos, variables de entorno ni dependencias. Par
 
 ### Enlaces de entrega
 
-- **Sitio publicado:** pendiente de publicación; el responsable de la entrega agregará aquí la URL del hosting.
+- **Sitio publicado:** <http://vimsjordi.free.nf/calculadora-prestamos/index.php>
 - **Repositorio Git público:** <https://github.com/Jvimos/calculadora-prestamo>
 
 ## Inicializar y subir a GitHub
