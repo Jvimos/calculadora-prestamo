@@ -89,24 +89,5 @@ git push -u origin main
 
 Sustituye `<USUARIO>` y `<REPOSITORIO>` por los datos reales del repositorio. Después, reemplaza los estados pendientes de la sección **Enlaces de entrega** con las URLs definitivas.
 
-## Crear un ZIP limpio
-
-Ejecuta estos comandos desde PowerShell. El archivo comprimido queda **fuera** de la carpeta del proyecto para evitar incluirse a sí mismo:
-
-```powershell
-cd C:\xampp\htdocs\calculadora-prestamos
-$destino = "C:\xampp\htdocs\calculadora-prestamos-entrega.zip"
-if (Test-Path $destino) { Remove-Item $destino }
-Compress-Archive -Path .\index.php, .\README.md, .\.gitignore, .\clases, .\assets, .\tests -DestinationPath $destino
-```
-
-El ZIP contiene únicamente archivos de la aplicación, documentación y pruebas; no incluye `.git`, dependencias ni archivos temporales.
-
-## Guion para video (máximo 3 minutos)
-
-1. **Presentación (0:00–0:20):** Indica el objetivo de la calculadora y que está desarrollada en PHP con POO para la actividad APE de la Unidad 5.
-2. **Funcionamiento e ingreso de datos (0:20–0:55):** Abre el sitio, muestra el formulario accesible y explica el monto, la tasa anual admitida (mayor que 0 % y hasta 100 % inclusive), el rango referencial (15.60 %–16.77 %) y el plazo entero en meses. Ingresa un ejemplo: monto 2500, tasa 16 y plazo 12.
-3. **Resultados y fórmula (0:55–1:25):** Calcula y explica interés simple: `2500 × 0.16 × (12 / 12) = 400`; total `2900`; cuota aproximada `2900 / 12 = 241.67`. Muestra también el mensaje al probar un dato inválido.
-4. **POO y seguridad (1:25–2:10):** Enseña `clases/prestamo.php`; describe atributos privados, constructor validado, getters y los cuatro métodos públicos. Señala la validación del POST, escape HTML, token CSRF y ausencia de almacenamiento de datos.
-5. **Hosting y repositorio (2:10–2:50):** Muestra la URL pública ya desplegada y el repositorio GitHub. Recorre brevemente cómo se publica `index.php`, `clases/` y `assets/`. Si aún no están creados, publica el sitio y crea el repositorio antes de grabar esta parte.
-6. **Cierre (2:50–3:00):** Resume que la app calcula, valida y presenta la estimación, aclarando que no sustituye una cotización financiera.
+## Autor SLOGN VIMS TOP GLOBAL
+**Nombre:** Vimos Lema Juan Carlos
