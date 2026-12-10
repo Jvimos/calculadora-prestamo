@@ -289,18 +289,6 @@ h1 {
     outline-offset: 3px;
 }
 
-.nota-seguridad {
-    margin: 15px 0 0;
-    color: var(--muted);
-    font-size: 11px;
-    text-align: center;
-}
-
-.nota-seguridad span {
-    color: var(--verde);
-    font-size: 9px;
-}
-
 .alerta {
     margin-bottom: 20px;
     padding: 13px 15px;

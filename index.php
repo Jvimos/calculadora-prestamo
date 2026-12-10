@@ -207,7 +207,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <span aria-hidden="true">→</span>
                     </button>
                 </form>
-                <p class="nota-seguridad"><span aria-hidden="true">●</span> Tus datos se procesan en esta página y no se almacenan.</p>
             </section>
 
             <section class="tarjeta resultados-tarjeta" aria-labelledby="titulo-resultados" aria-live="polite">
